@@ -1,0 +1,3 @@
+Persian translations are sourced from Tanzil: fa.fooladvand, fa.makarem, fa.ghomshei, fa.ansarian.
+Translations are for non-commercial use subject to the source terms. They are human interpretations of meaning and do not replace the Arabic Quran text.
+Source and terms: https://tanzil.net/trans/

@@ -1,0 +1,686 @@
+[
+  {
+    "number": 1,
+    "name_ar": "الفاتحة",
+    "ayah_count": 7,
+    "revelation": "مکی"
+  },
+  {
+    "number": 2,
+    "name_ar": "البقرة",
+    "ayah_count": 286,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 3,
+    "name_ar": "آل‌عمران",
+    "ayah_count": 200,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 4,
+    "name_ar": "النساء",
+    "ayah_count": 176,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 5,
+    "name_ar": "المائدة",
+    "ayah_count": 120,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 6,
+    "name_ar": "الأنعام",
+    "ayah_count": 165,
+    "revelation": "مکی"
+  },
+  {
+    "number": 7,
+    "name_ar": "الأعراف",
+    "ayah_count": 206,
+    "revelation": "مکی"
+  },
+  {
+    "number": 8,
+    "name_ar": "الأنفال",
+    "ayah_count": 75,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 9,
+    "name_ar": "التوبة",
+    "ayah_count": 129,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 10,
+    "name_ar": "یونس",
+    "ayah_count": 109,
+    "revelation": "مکی"
+  },
+  {
+    "number": 11,
+    "name_ar": "هود",
+    "ayah_count": 123,
+    "revelation": "مکی"
+  },
+  {
+    "number": 12,
+    "name_ar": "یوسف",
+    "ayah_count": 111,
+    "revelation": "مکی"
+  },
+  {
+    "number": 13,
+    "name_ar": "الرعد",
+    "ayah_count": 43,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 14,
+    "name_ar": "ابراهیم",
+    "ayah_count": 52,
+    "revelation": "مکی"
+  },
+  {
+    "number": 15,
+    "name_ar": "الحجر",
+    "ayah_count": 99,
+    "revelation": "مکی"
+  },
+  {
+    "number": 16,
+    "name_ar": "النحل",
+    "ayah_count": 128,
+    "revelation": "مکی"
+  },
+  {
+    "number": 17,
+    "name_ar": "الإسراء",
+    "ayah_count": 111,
+    "revelation": "مکی"
+  },
+  {
+    "number": 18,
+    "name_ar": "الکهف",
+    "ayah_count": 110,
+    "revelation": "مکی"
+  },
+  {
+    "number": 19,
+    "name_ar": "مریم",
+    "ayah_count": 98,
+    "revelation": "مکی"
+  },
+  {
+    "number": 20,
+    "name_ar": "طه",
+    "ayah_count": 135,
+    "revelation": "مکی"
+  },
+  {
+    "number": 21,
+    "name_ar": "الأنبیاء",
+    "ayah_count": 112,
+    "revelation": "مکی"
+  },
+  {
+    "number": 22,
+    "name_ar": "الحج",
+    "ayah_count": 78,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 23,
+    "name_ar": "المؤمنون",
+    "ayah_count": 118,
+    "revelation": "مکی"
+  },
+  {
+    "number": 24,
+    "name_ar": "النور",
+    "ayah_count": 64,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 25,
+    "name_ar": "الفرقان",
+    "ayah_count": 77,
+    "revelation": "مکی"
+  },
+  {
+    "number": 26,
+    "name_ar": "الشعراء",
+    "ayah_count": 227,
+    "revelation": "مکی"
+  },
+  {
+    "number": 27,
+    "name_ar": "النمل",
+    "ayah_count": 93,
+    "revelation": "مکی"
+  },
+  {
+    "number": 28,
+    "name_ar": "القصص",
+    "ayah_count": 88,
+    "revelation": "مکی"
+  },
+  {
+    "number": 29,
+    "name_ar": "العنکبوت",
+    "ayah_count": 69,
+    "revelation": "مکی"
+  },
+  {
+    "number": 30,
+    "name_ar": "الروم",
+    "ayah_count": 60,
+    "revelation": "مکی"
+  },
+  {
+    "number": 31,
+    "name_ar": "لقمان",
+    "ayah_count": 34,
+    "revelation": "مکی"
+  },
+  {
+    "number": 32,
+    "name_ar": "السجدة",
+    "ayah_count": 30,
+    "revelation": "مکی"
+  },
+  {
+    "number": 33,
+    "name_ar": "الأحزاب",
+    "ayah_count": 73,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 34,
+    "name_ar": "سبأ",
+    "ayah_count": 54,
+    "revelation": "مکی"
+  },
+  {
+    "number": 35,
+    "name_ar": "فاطر",
+    "ayah_count": 45,
+    "revelation": "مکی"
+  },
+  {
+    "number": 36,
+    "name_ar": "یس",
+    "ayah_count": 83,
+    "revelation": "مکی"
+  },
+  {
+    "number": 37,
+    "name_ar": "الصافات",
+    "ayah_count": 182,
+    "revelation": "مکی"
+  },
+  {
+    "number": 38,
+    "name_ar": "ص",
+    "ayah_count": 88,
+    "revelation": "مکی"
+  },
+  {
+    "number": 39,
+    "name_ar": "الزمر",
+    "ayah_count": 75,
+    "revelation": "مکی"
+  },
+  {
+    "number": 40,
+    "name_ar": "غافر",
+    "ayah_count": 85,
+    "revelation": "مکی"
+  },
+  {
+    "number": 41,
+    "name_ar": "فصلت",
+    "ayah_count": 54,
+    "revelation": "مکی"
+  },
+  {
+    "number": 42,
+    "name_ar": "الشوری",
+    "ayah_count": 53,
+    "revelation": "مکی"
+  },
+  {
+    "number": 43,
+    "name_ar": "الزخرف",
+    "ayah_count": 89,
+    "revelation": "مکی"
+  },
+  {
+    "number": 44,
+    "name_ar": "الدخان",
+    "ayah_count": 59,
+    "revelation": "مکی"
+  },
+  {
+    "number": 45,
+    "name_ar": "الجاثیة",
+    "ayah_count": 37,
+    "revelation": "مکی"
+  },
+  {
+    "number": 46,
+    "name_ar": "الأحقاف",
+    "ayah_count": 35,
+    "revelation": "مکی"
+  },
+  {
+    "number": 47,
+    "name_ar": "محمد",
+    "ayah_count": 38,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 48,
+    "name_ar": "الفتح",
+    "ayah_count": 29,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 49,
+    "name_ar": "الحجرات",
+    "ayah_count": 18,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 50,
+    "name_ar": "ق",
+    "ayah_count": 45,
+    "revelation": "مکی"
+  },
+  {
+    "number": 51,
+    "name_ar": "الذاریات",
+    "ayah_count": 60,
+    "revelation": "مکی"
+  },
+  {
+    "number": 52,
+    "name_ar": "الطور",
+    "ayah_count": 49,
+    "revelation": "مکی"
+  },
+  {
+    "number": 53,
+    "name_ar": "النجم",
+    "ayah_count": 62,
+    "revelation": "مکی"
+  },
+  {
+    "number": 54,
+    "name_ar": "القمر",
+    "ayah_count": 55,
+    "revelation": "مکی"
+  },
+  {
+    "number": 55,
+    "name_ar": "الرحمن",
+    "ayah_count": 78,
+    "revelation": "مکی"
+  },
+  {
+    "number": 56,
+    "name_ar": "الواقعة",
+    "ayah_count": 96,
+    "revelation": "مکی"
+  },
+  {
+    "number": 57,
+    "name_ar": "الحدید",
+    "ayah_count": 29,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 58,
+    "name_ar": "المجادلة",
+    "ayah_count": 22,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 59,
+    "name_ar": "الحشر",
+    "ayah_count": 24,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 60,
+    "name_ar": "الممتحنة",
+    "ayah_count": 13,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 61,
+    "name_ar": "الصف",
+    "ayah_count": 14,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 62,
+    "name_ar": "الجمعة",
+    "ayah_count": 11,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 63,
+    "name_ar": "المنافقون",
+    "ayah_count": 11,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 64,
+    "name_ar": "التغابن",
+    "ayah_count": 18,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 65,
+    "name_ar": "الطلاق",
+    "ayah_count": 12,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 66,
+    "name_ar": "التحریم",
+    "ayah_count": 12,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 67,
+    "name_ar": "الملک",
+    "ayah_count": 30,
+    "revelation": "مکی"
+  },
+  {
+    "number": 68,
+    "name_ar": "القلم",
+    "ayah_count": 52,
+    "revelation": "مکی"
+  },
+  {
+    "number": 69,
+    "name_ar": "الحاقة",
+    "ayah_count": 52,
+    "revelation": "مکی"
+  },
+  {
+    "number": 70,
+    "name_ar": "المعارج",
+    "ayah_count": 44,
+    "revelation": "مکی"
+  },
+  {
+    "number": 71,
+    "name_ar": "نوح",
+    "ayah_count": 28,
+    "revelation": "مکی"
+  },
+  {
+    "number": 72,
+    "name_ar": "الجن",
+    "ayah_count": 28,
+    "revelation": "مکی"
+  },
+  {
+    "number": 73,
+    "name_ar": "المزمل",
+    "ayah_count": 20,
+    "revelation": "مکی"
+  },
+  {
+    "number": 74,
+    "name_ar": "المدثر",
+    "ayah_count": 56,
+    "revelation": "مکی"
+  },
+  {
+    "number": 75,
+    "name_ar": "القیامة",
+    "ayah_count": 40,
+    "revelation": "مکی"
+  },
+  {
+    "number": 76,
+    "name_ar": "الإنسان",
+    "ayah_count": 31,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 77,
+    "name_ar": "المرسلات",
+    "ayah_count": 50,
+    "revelation": "مکی"
+  },
+  {
+    "number": 78,
+    "name_ar": "النبأ",
+    "ayah_count": 40,
+    "revelation": "مکی"
+  },
+  {
+    "number": 79,
+    "name_ar": "النازعات",
+    "ayah_count": 46,
+    "revelation": "مکی"
+  },
+  {
+    "number": 80,
+    "name_ar": "عبس",
+    "ayah_count": 42,
+    "revelation": "مکی"
+  },
+  {
+    "number": 81,
+    "name_ar": "التکویر",
+    "ayah_count": 29,
+    "revelation": "مکی"
+  },
+  {
+    "number": 82,
+    "name_ar": "الانفطار",
+    "ayah_count": 19,
+    "revelation": "مکی"
+  },
+  {
+    "number": 83,
+    "name_ar": "المطففین",
+    "ayah_count": 36,
+    "revelation": "مکی"
+  },
+  {
+    "number": 84,
+    "name_ar": "الانشقاق",
+    "ayah_count": 25,
+    "revelation": "مکی"
+  },
+  {
+    "number": 85,
+    "name_ar": "البروج",
+    "ayah_count": 22,
+    "revelation": "مکی"
+  },
+  {
+    "number": 86,
+    "name_ar": "الطارق",
+    "ayah_count": 17,
+    "revelation": "مکی"
+  },
+  {
+    "number": 87,
+    "name_ar": "الأعلی",
+    "ayah_count": 19,
+    "revelation": "مکی"
+  },
+  {
+    "number": 88,
+    "name_ar": "الغاشیة",
+    "ayah_count": 26,
+    "revelation": "مکی"
+  },
+  {
+    "number": 89,
+    "name_ar": "الفجر",
+    "ayah_count": 30,
+    "revelation": "مکی"
+  },
+  {
+    "number": 90,
+    "name_ar": "البلد",
+    "ayah_count": 20,
+    "revelation": "مکی"
+  },
+  {
+    "number": 91,
+    "name_ar": "الشمس",
+    "ayah_count": 15,
+    "revelation": "مکی"
+  },
+  {
+    "number": 92,
+    "name_ar": "اللیل",
+    "ayah_count": 21,
+    "revelation": "مکی"
+  },
+  {
+    "number": 93,
+    "name_ar": "الضحی",
+    "ayah_count": 11,
+    "revelation": "مکی"
+  },
+  {
+    "number": 94,
+    "name_ar": "الشرح",
+    "ayah_count": 8,
+    "revelation": "مکی"
+  },
+  {
+    "number": 95,
+    "name_ar": "التین",
+    "ayah_count": 8,
+    "revelation": "مکی"
+  },
+  {
+    "number": 96,
+    "name_ar": "العلق",
+    "ayah_count": 19,
+    "revelation": "مکی"
+  },
+  {
+    "number": 97,
+    "name_ar": "القدر",
+    "ayah_count": 5,
+    "revelation": "مکی"
+  },
+  {
+    "number": 98,
+    "name_ar": "البینة",
+    "ayah_count": 8,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 99,
+    "name_ar": "الزلزلة",
+    "ayah_count": 8,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 100,
+    "name_ar": "العادیات",
+    "ayah_count": 11,
+    "revelation": "مکی"
+  },
+  {
+    "number": 101,
+    "name_ar": "القارعة",
+    "ayah_count": 11,
+    "revelation": "مکی"
+  },
+  {
+    "number": 102,
+    "name_ar": "التکاثر",
+    "ayah_count": 8,
+    "revelation": "مکی"
+  },
+  {
+    "number": 103,
+    "name_ar": "العصر",
+    "ayah_count": 3,
+    "revelation": "مکی"
+  },
+  {
+    "number": 104,
+    "name_ar": "الهمزة",
+    "ayah_count": 9,
+    "revelation": "مکی"
+  },
+  {
+    "number": 105,
+    "name_ar": "الفیل",
+    "ayah_count": 5,
+    "revelation": "مکی"
+  },
+  {
+    "number": 106,
+    "name_ar": "قریش",
+    "ayah_count": 4,
+    "revelation": "مکی"
+  },
+  {
+    "number": 107,
+    "name_ar": "الماعون",
+    "ayah_count": 7,
+    "revelation": "مکی"
+  },
+  {
+    "number": 108,
+    "name_ar": "الکوثر",
+    "ayah_count": 3,
+    "revelation": "مکی"
+  },
+  {
+    "number": 109,
+    "name_ar": "الکافرون",
+    "ayah_count": 6,
+    "revelation": "مکی"
+  },
+  {
+    "number": 110,
+    "name_ar": "النصر",
+    "ayah_count": 3,
+    "revelation": "مدنی"
+  },
+  {
+    "number": 111,
+    "name_ar": "المسد",
+    "ayah_count": 5,
+    "revelation": "مکی"
+  },
+  {
+    "number": 112,
+    "name_ar": "الإخلاص",
+    "ayah_count": 4,
+    "revelation": "مکی"
+  },
+  {
+    "number": 113,
+    "name_ar": "الفلق",
+    "ayah_count": 7,
+    "revelation": "مکی"
+  },
+  {
+    "number": 114,
+    "name_ar": "الناس",
+    "ayah_count": 6,
+    "revelation": "مکی"
+  }
+]
